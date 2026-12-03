@@ -1,0 +1,23 @@
+{
+    // Serves the portfolio at http://localhost:5500 (see serve.py).
+    // Port 8080 is taken by the EDB Postgres web server (httpd), so we use 5500 instead.
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "serve portfolio",
+            "type": "shell",
+            "command": "python",
+            "args": ["-u", "${workspaceFolder}/.vscode/serve.py"],
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "static-server",
+                "pattern": { "regexp": "^__no_problems__$" },
+                "background": {
+                    "activeBegin": true,
+                    "beginsPattern": "Serving HTTP",
+                    "endsPattern": "Serving HTTP"
+                }
+            }
+        }
+    ]
+}

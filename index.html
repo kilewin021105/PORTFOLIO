@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arwin Kile Hongoy — Web Designer &amp; 3D / 2D Artist</title>
+    <meta
+      name="description"
+      content="Portfolio of Arwin Kile Hongoy, a web designer and 3D &amp; 2D artist creating user-focused websites, 3D models, and digital illustrations."
+    />
+    <meta name="theme-color" content="#070707" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Arwin Kile Hongoy — Web Designer &amp; 3D / 2D Artist" />
+    <meta
+      property="og:description"
+      content="Portfolio of Arwin Kile Hongoy — clean, user-focused websites, 3D models, animations, and 2D artwork."
+    />
+    <meta property="og:image" content="assets/portrait.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Arwin Kile Hongoy — Web Designer &amp; 3D / 2D Artist" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Arwin Kile Hongoy — clean, user-focused websites, 3D models, animations, and 2D artwork."
+    />
+    <meta name="twitter:image" content="assets/portrait.png" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23070707'/%3E%3Cpath fill='%23e63946' d='M12 2c.5 4.9 5.1 9.5 10 10-4.9.5-9.5 5.1-10 10-.5-4.9-5.1-9.5-10-10 4.9-.5 9.5-5.1 10-10Z'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&family=Dancing+Script:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="top">
+      <div class="hero__backdrop" aria-hidden="true">
+        <span>PORTFOLIO</span>
+      </div>
+
+      <div class="hero__photo">
+        <img
+          src="assets/portrait.png"
+          alt="Portrait of Arwin Kile Hongoy"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="topbar">
+        <div class="shell topbar__inner">
+          <p class="eyebrow">
+            <span class="eyebrow__accent">Web Designer</span>
+            <span class="eyebrow__sub">3D &amp; 2D Artist</span>
+          </p>
+          <nav class="topbar__nav" aria-label="Primary">
+            <a href="#projects">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <p class="topbar__right">
+            <span>Available for freelance</span>
+            <svg class="star" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 0c.6 5.9 6.1 11.4 12 12-5.9.6-11.4 6.1-12 12-.6-5.9-6.1-11.4-12-12C5.9 11.4 11.4 5.9 12 0Z"
+              />
+            </svg>
+          </p>
+        </div>
+      </div>
+
+      <div class="shell hero__grid">
+        <div class="hero__intro">
+          <p class="script reveal">Hello, I&rsquo;m</p>
+          <h1 class="hero__name reveal">
+            <span>Arwin Kile</span>
+            <span>Hongoy</span>
+          </h1>
+          <p class="hero__role reveal">
+            Web Designer &amp;<br />3D &amp; 2D Artist
+          </p>
+          <p class="hero__bio reveal">
+            I design clean, user-focused websites and create 3D models and 2D
+            artwork that bring ideas to life. From interfaces to illustrations
+            and rendered scenes, I blend visual storytelling with thoughtful
+            design in everything I make.
+          </p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#contact">Let&rsquo;s talk</a>
+            <a class="btn btn--ghost" href="#projects">View my work</a>
+          </div>
+          <p class="badge reveal">
+            <span class="badge__dot" aria-hidden="true"></span> Available
+            worldwide
+          </p>
+        </div>
+
+        <aside class="hero__side">
+          <p class="hero__note">
+            <span class="note__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 0c.6 5.9 6.1 11.4 12 12-5.9.6-11.4 6.1-12 12-.6-5.9-6.1-11.4-12-12C5.9 11.4 11.4 5.9 12 0Z"
+                />
+              </svg>
+            </span>
+            Turning ideas<br />into powerful<br />digital experiences.
+          </p>
+
+          <dl class="stats">
+            <div class="stat">
+              <dt class="stat__label">Years<br />Experience</dt>
+              <dd class="stat__num" data-stat="years" data-suffix="+">0</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Projects<br />Completed</dt>
+              <dd class="stat__num" data-stat="projects">0</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">Satisfied<br />Clients</dt>
+              <dd class="stat__num" data-stat="clients">0</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ PROJECTS ============ -->
+      <section class="section projects" id="projects">
+        <div class="shell">
+          <div class="section__head reveal">
+            <h2 class="section__title">Selected Projects</h2>
+            <span class="rule" aria-hidden="true"></span>
+            <span class="section__count" id="project-count" hidden></span>
+          </div>
+
+          <ol class="project-grid" id="project-grid" hidden></ol>
+
+          <div class="projects-empty reveal" id="projects-empty">
+            <span class="projects-empty__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 0c.6 5.9 6.1 11.4 12 12-5.9.6-11.4 6.1-12 12-.6-5.9-6.1-11.4-12-12C5.9 11.4 11.4 5.9 12 0Z"
+                />
+              </svg>
+            </span>
+            <div class="projects-empty__text">
+              <h3 class="projects-empty__title">New work is on the way</h3>
+              <p class="projects-empty__copy">
+                I&rsquo;m curating my latest case studies right now. In the
+                meantime, I&rsquo;m happy to walk you through recent work
+                personally.
+              </p>
+            </div>
+            <a class="link-arrow" href="#contact">
+              Get in touch
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION / PROCESS / QUOTE ============ -->
+      <section class="section panels" id="about">
+        <div class="panels__grid">
+          <div class="panel panel--edu reveal">
+            <h2 class="panel__title">Education &amp; Skills</h2>
+
+            <h3 class="panel__sub">Education</h3>
+            <ul class="edu">
+              <li class="edu__item">
+                <div>
+                  <h4 class="edu__degree">
+                    Bachelor in Information Technology
+                  </h4>
+                  <p class="edu__place">Buenavista Community College</p>
+                </div>
+              </li>
+            </ul>
+
+            <h3 class="panel__sub">Skills</h3>
+            <div class="skill-group">
+              <h4 class="skill-group__label">Web Design</h4>
+              <ul class="tags">
+                <li>UI/UX Design</li>
+                <li>Figma</li>
+                <li>HTML / CSS</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h4 class="skill-group__label">3D Art</h4>
+              <ul class="tags">
+                <li>Blender</li>
+                <li>3D Modeling</li>
+                <li>Texturing</li>
+                <li>Lighting &amp; Rendering</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h4 class="skill-group__label">2D Art</h4>
+              <ul class="tags">
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>Digital Illustration</li>
+                <li>Graphic Design</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="panel panel--process reveal">
+            <h2 class="panel__title">Work Process</h2>
+            <ol class="process">
+              <li class="process__step">
+                <span class="process__num">01</span>
+                <span class="process__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5" />
+                    <path d="m16 16 4.5 4.5" />
+                  </svg>
+                </span>
+                <div class="process__text">
+                  <h3>Discover</h3>
+                  <p>
+                    Learning your goals, audience, and the story the project
+                    needs to tell.
+                  </p>
+                </div>
+              </li>
+              <li class="process__step">
+                <span class="process__num">02</span>
+                <span class="process__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M9 17h6M10 20h4M12 3a6 6 0 0 1 3.6 10.8c-.6.5-.9 1.1-.9 1.8H9.3c0-.7-.3-1.3-.9-1.8A6 6 0 0 1 12 3Z"
+                    />
+                  </svg>
+                </span>
+                <div class="process__text">
+                  <h3>Concept</h3>
+                  <p>
+                    Moodboards, sketches, and wireframes that set the visual
+                    direction.
+                  </p>
+                </div>
+              </li>
+              <li class="process__step">
+                <span class="process__num">03</span>
+                <span class="process__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="m15.5 4.5 4 4M3.5 20.5l1.2-4.4L16.1 4.7a2 2 0 0 1 2.8 0l.4.4a2 2 0 0 1 0 2.8L7.9 19.3l-4.4 1.2Z"
+                    />
+                  </svg>
+                </span>
+                <div class="process__text">
+                  <h3>Design</h3>
+                  <p>
+                    Crafting interfaces, illustrations, and 2D assets with style
+                    and clarity.
+                  </p>
+                </div>
+              </li>
+              <li class="process__step">
+                <span class="process__num">04</span>
+                <span class="process__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7L12 2.5ZM3.5 7 12 11.5 20.5 7M12 11.5v10"
+                    />
+                  </svg>
+                </span>
+                <div class="process__text">
+                  <h3>Build</h3>
+                  <p>
+                    Modeling, texturing, and rendering 3D assets, and developing
+                    responsive websites.
+                  </p>
+                </div>
+              </li>
+              <li class="process__step">
+                <span class="process__num">05</span>
+                <span class="process__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M21 3 10.5 13.5M21 3l-6.8 18-3.7-7.5L3 9.8 21 3Z"
+                    />
+                  </svg>
+                </span>
+                <div class="process__text">
+                  <h3>Deliver</h3>
+                  <p>
+                    Refining every detail and handing over polished,
+                    ready-to-use files.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="panel panel--quote reveal">
+            <svg class="quote__mark" viewBox="0 0 48 32" aria-hidden="true">
+              <path
+                d="M20 32H4L12 0h14l-6 14h6v18Zm24 0H28l8-32h14l-6 14h6v18Z"
+              />
+            </svg>
+            <blockquote class="quote__text">
+              Every pixel<br />and every polygon<br />should tell<br />a story.
+            </blockquote>
+            <p class="quote__sign">Arwin Kile Hongoy</p>
+            <div class="quote__cta">
+              <p>Web Designer<br />&amp; 3D / 2D Artist</p>
+              <svg class="star star--lg" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 0c.6 5.9 6.1 11.4 12 12-5.9.6-11.4 6.1-12 12-.6-5.9-6.1-11.4-12-12C5.9 11.4 11.4 5.9 12 0Z"
+                />
+              </svg>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="shell contact__grid">
+          <div class="contact__lead reveal">
+            <h2 class="contact__title">
+              Let&rsquo;s work<br />together
+              <svg class="star star--md" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 0c.6 5.9 6.1 11.4 12 12-5.9.6-11.4 6.1-12 12-.6-5.9-6.1-11.4-12-12C5.9 11.4 11.4 5.9 12 0Z"
+                />
+              </svg>
+            </h2>
+            <p class="contact__copy">
+              I&rsquo;m currently open for new projects and collaborations.
+              Let&rsquo;s create something amazing that drives results.
+            </p>
+            <a class="pill" href="mailto:hongoyarwinkile004@gmail.com">
+              <span class="pill__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5" />
+                </svg>
+              </span>
+              Available for freelance
+            </a>
+          </div>
+
+          <ul class="contact__list reveal">
+            <li>
+              <span class="c-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </span>
+              <a href="mailto:hongoyarwinkile004@gmail.com"
+                >hongoyarwinkile004@gmail.com</a
+              >
+            </li>
+            <li>
+              <span class="c-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M7 3.5h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 5.5 5.7 2 2 0 0 1 7 3.5Z"
+                  />
+                </svg>
+              </span>
+              <a href="tel:09268677641">09268677641</a>
+            </li>
+            <li>
+              <span class="c-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21.5s7-6.1 7-11.1a7 7 0 1 0-14 0c0 5 7 11.1 7 11.1Z"
+                  />
+                  <circle cx="12" cy="10.2" r="2.6" />
+                </svg>
+              </span>
+              <span>kabasacan Sagbayan Bohol</span>
+            </li>
+          </ul>
+
+          <div class="contact__visual reveal" aria-hidden="true">
+            <div class="laptop">
+              <div class="laptop__lid">
+                <div class="laptop__screen">
+                  <div class="screen__nav">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <p class="screen__head">
+                    We<br />Design<br />Digital<br />Experiences
+                  </p>
+                  <div class="screen__slab"></div>
+                  <div class="screen__bars"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="laptop__base"></div>
+            </div>
+            <div class="mug">
+              <span class="mug__handle"></span><span class="mug__mark">A</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="shell footer">
+          <p>
+            &copy; <span id="year">2026</span> Arwin Kile Hongoy. All rights
+            reserved.
+          </p>
+          <p class="footer__links">
+            <a href="#top">Back to top</a>
+            <span aria-hidden="true">/</span>
+            <a href="#projects">Projects</a>
+            <span aria-hidden="true">/</span>
+            <a href="#about">About</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/projects.js"></script>
+    <script src="js/file-types.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

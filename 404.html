@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — Arwin Kile Hongoy</title>
+    <meta name="theme-color" content="#070707" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      .notfound {
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: var(--gutter);
+        text-align: center;
+        background:
+          radial-gradient(80% 70% at 50% 45%, rgba(140, 16, 26, 0.22) 0%, transparent 65%),
+          var(--black);
+      }
+      .notfound__box {
+        max-width: 34rem;
+        display: grid;
+        gap: 1.25rem;
+        justify-items: center;
+      }
+      .notfound__code {
+        font-family: var(--display);
+        font-size: clamp(4.5rem, 16vw, 8.5rem);
+        line-height: 0.9;
+        color: var(--red);
+      }
+      .notfound__title {
+        font-family: var(--display);
+        font-size: clamp(1.35rem, 3vw, 2rem);
+        text-transform: uppercase;
+      }
+      .notfound__copy {
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="notfound">
+      <div class="notfound__box">
+        <p class="notfound__code">404</p>
+        <h1 class="notfound__title">Page not found</h1>
+        <p class="notfound__copy">
+          The page you are looking for doesn&rsquo;t exist or has been moved.
+        </p>
+        <a class="btn btn--primary" href="./">Back to portfolio</a>
+      </div>
+    </main>
+  </body>
+</html>
